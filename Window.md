@@ -2,7 +2,7 @@
 none
 
 # Functions
-- [Show](Window:Show())
+- [Show](https://github.com/astriaInight/StudioWidgetsRemade/wiki/Window:Show())
 - [Hide]()
 - [IsVisible]()
 - [ToggleVisible]()
