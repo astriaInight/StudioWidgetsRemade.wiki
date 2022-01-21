@@ -2,8 +2,8 @@
 none
 
 # Functions
-- Show
-- Hide
-- IsVisible
-- ToggleVisible
-- TitledSection
+- [Show](Window:Show())
+- [Hide]()
+- [IsVisible]()
+- [ToggleVisible]()
+- [TitledSection]()
