@@ -1,5 +1,5 @@
 # Properties
-- `<bool> Checked`
+- `<bool>` Checked
 
 # Functions
 none
