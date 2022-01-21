@@ -2,7 +2,7 @@
 none
 
 # Functions
-- [Show](Window:Show())
+- [Show]("Window:Show()")
 - [Hide]()
 - [IsVisible]()
 - [ToggleVisible]()
