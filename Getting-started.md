@@ -1,5 +1,5 @@
 # Import the module
-You can find the module in releases.
+You can find the module in [releases](https://github.com/astriaInight/StudioWidgetsRemade/releases).
 Put the module wherever you like inside of the plugin.
 
 ```lua
