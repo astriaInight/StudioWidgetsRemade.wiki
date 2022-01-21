@@ -1,3 +1,3 @@
 # [Window]()
 ## Components
-- [TitledSection]()
+- [TitledSection](https://github.com/astriaInight/StudioWidgetsRemade/wiki/TitledSection)
