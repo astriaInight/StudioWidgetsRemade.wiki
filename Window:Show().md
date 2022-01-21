@@ -1,2 +1,2 @@
 # What is this?
-Hides the window.
+Shows the window.
