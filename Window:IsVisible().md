@@ -1,0 +1,4 @@
+# Returns
+```lua
+<boolean> visible
+```
